@@ -135,9 +135,37 @@ get_header();
         </p>
 
         <div class="contact-availability">
-          <strong>Antonio</strong>
-          <span>Services &amp; Compagnie</span>
-          <span>Grenoble et alentours · Sur rendez-vous</span>
+
+          <span class="contact-phone-kicker">
+            PAR TÉLÉPHONE
+          </span>
+
+          <h3>Un premier échange</h3>
+
+          <p>
+            Je suis joignable par téléphone pour prendre le temps
+            d'échanger avec vous et répondre à vos questions.
+          </p>
+
+          <p>
+            Un échange téléphonique précède toute prise de rendez-vous.
+          </p>
+
+          <a
+            href="tel:+33689676964"
+            class="contact-phone-number"
+          >
+            06 89 67 69 64
+          </a>
+
+          <a
+            href="tel:+33689676964"
+            class="contact-call-button"
+          >
+            <span>APPELER ANTONIO</span>
+            <span aria-hidden="true">✦</span>
+          </a>
+
         </div>
 
       </div>

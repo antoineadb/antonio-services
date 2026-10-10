@@ -2360,3 +2360,93 @@ html {
     height: auto;
     max-width: 100%;
 }
+/* =========================================
+   CONTACT - BLOC TELEPHONE
+   ========================================= */
+
+.contact-availability {
+    margin-top: 35px;
+    padding-top: 38px;
+    border-top: 1px solid #d9e1e7;
+}
+
+.contact-phone-kicker {
+    display: block;
+    margin-bottom: 18px;
+    color: #d1a72c;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+}
+
+.contact-availability h3 {
+    margin: 0 0 25px;
+    color: #526b80;
+    font-size: 2.5rem;
+    line-height: 1.1;
+}
+
+.contact-availability p {
+    margin: 0 0 18px;
+    color: #526b80;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.contact-phone-number {
+    display: block;
+    margin: 32px 0 25px;
+    color: #d1a72c;
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-phone-number:hover {
+    color: #b88e1c;
+}
+
+.contact-call-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 30px;
+    background: #d1a72c;
+    color: #241525;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.contact-call-button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    color: #241525;
+}
+
+
+/* =========================================
+   VERSION MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .contact-availability h3 {
+        font-size: 2rem;
+    }
+
+    .contact-phone-number {
+        font-size: 1.7rem;
+    }
+
+    .contact-call-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
