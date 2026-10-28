@@ -2450,3 +2450,191 @@ html {
     }
 
 }
+
+/* =========================================================
+   PAGE TARIFS â€” Antonio Services & Compagnie
+   Ã€ ajouter Ã  la fin de style.css
+   ========================================================= */
+
+.tarifs-page {
+    color: var(--ink, #17324a);
+    background: #fff;
+}
+
+.tarifs-container {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.tarifs-hero {
+    padding: 76px 0 68px;
+    color: #fff;
+    background: linear-gradient(135deg, #08385f 0%, #0d4f86 68%, #176b9e 100%);
+}
+
+.tarifs-eyebrow {
+    margin: 0 0 12px;
+    color: #dceaf2;
+    font-size: .88rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+
+.tarifs-hero h1 {
+    max-width: 760px;
+    margin: 0 0 18px;
+    color: #fff;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    line-height: 1.12;
+}
+
+.tarifs-hero p:last-child {
+    max-width: 720px;
+    margin: 0;
+    color: #f1f7fb;
+    font-size: 1.12rem;
+}
+
+.tarifs-section {
+    padding: 62px 0;
+}
+
+.tarifs-section--soft {
+    background: #f3f8fb;
+}
+
+.tarifs-section h2 {
+    margin: 0 0 12px;
+    color: #08385f;
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+    line-height: 1.25;
+}
+
+.tarifs-intro {
+    max-width: 760px;
+    margin: 0 0 30px;
+    color: #5d7284;
+}
+
+.tarifs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.tarifs-card {
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #dce7ee;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(8, 56, 95, .06);
+}
+
+.tarifs-card h3 {
+    margin: 0 0 10px;
+    color: #0d4f86;
+    font-size: 1.3rem;
+}
+
+.tarifs-card p {
+    margin: 0 0 16px;
+}
+
+
+.tarifs-price {
+    margin: 4px 0 16px;
+    color: #08385f;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.tarifs-price small {
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.tarifs-card ul {
+    margin: 0 0 18px;
+    padding-left: 20px;
+}
+
+.tarifs-card li {
+    margin: 0 0 8px;
+}
+
+.tarifs-note {
+    margin-top: auto !important;
+    padding-top: 14px;
+    color: #5d7284;
+    font-size: .92rem;
+}
+
+.tarifs-single {
+    max-width: 760px;
+}
+
+.tarifs-callout {
+    padding: 24px 26px;
+    background: #eaf5fb;
+    border-left: 4px solid #0d4f86;
+    border-radius: 10px;
+}
+
+.tarifs-callout p:last-child {
+    margin-bottom: 0;
+}
+
+.tarifs-cta {
+    padding: 54px 0;
+    text-align: center;
+    background: #eaf5fb;
+}
+
+.tarifs-cta h2 {
+    margin-bottom: 12px;
+}
+
+.tarifs-cta p {
+    max-width: 700px;
+    margin: 0 auto 22px;
+}
+
+.tarifs-cta .button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: #0d4f86;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.tarifs-cta .button:hover {
+    background: #08385f;
+}
+
+@media (max-width: 700px) {
+    .tarifs-hero {
+        padding: 54px 0 48px;
+    }
+
+    .tarifs-section {
+        padding: 44px 0;
+    }
+
+    .tarifs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tarifs-card {
+        padding: 23px;
+    }
+
+    .tarifs-container {
+        width: min(100% - 32px, 1120px);
+    }
+}
