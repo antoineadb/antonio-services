@@ -65,31 +65,36 @@ get_header();
 
     <div class="container">
 
-      <div class="services-category">
+      <div class="services-category services-category-massage">
 
         <div class="services-category-intro">
 
-          <span class="services-icon">💻</span>
+          <span class="services-icon">🤲</span>
 
-          <h2>Informatique &amp; solutions numériques</h2>
+          <h2>Massage tantrique &amp; bien-être</h2>
 
           <p>
-            Besoin d'aide avec votre ordinateur, votre smartphone,
-            votre connexion internet ou un projet de site web ?
-            Je peux vous accompagner, de l'installation au dépannage,
-            jusqu'à la création d'un site personnalisé.
+            Je vous propose une expérience de détente et de reconnexion
+            au corps, dans un cadre bienveillant, respectueux et confidentiel.
+          </p>
+
+          <p>
+            Découvrez mon approche du massage tantrique, les modalités
+            des séances et les tarifs sur mon site dédié.
           </p>
 
           <a
             class="button"
-            href="<?php echo esc_url( home_url('/informatique-grenoble/') ); ?>"
+            href="https://massage-tantrique-antonio.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            Découvrir mes services informatiques
+            Découvrir mon activité de massage
           </a>
 
         </div>
 
-      </div>
+    </div>
 
 
       <div class="services-category services-category-compagnie">
@@ -116,29 +121,6 @@ get_header();
         </div>
 
       </div>
-
-
-      <div class="services-category">
-
-        <div class="services-category-intro">
-
-          <span class="services-icon">🤲</span>
-
-          <h2>Massage sensuel &amp; bien-être</h2>
-
-          <p>
-            Une nouvelle activité autour du bien-être et de la détente
-            sera prochainement proposée.
-          </p>
-
-          <p>
-            <strong>Prochainement — actuellement en formation.</strong>
-          </p>
-
-        </div>
-
-      </div>
-
 
       <!-- ZONE D'INTERVENTION -->
 
